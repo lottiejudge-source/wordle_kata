@@ -35,8 +35,8 @@ class WordleTest(unittest.TestCase):
 def wordle(guess, answer):
     if type(guess) is not str or type(answer) is not str :
         return 'Please only input letters'
-    
-    if guess.isalpha() == False or answer.isalpha() == False :
+# can use not operator intead of == operator here, is that more pyhtonic?    
+    if not guess.isalpha()  or not answer.isalpha() :
         return "Please only input letters"
 
     if len(guess) is not 5 or len(answer) is not 5 :
